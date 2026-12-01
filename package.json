@@ -57,11 +57,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/KSS-Develop/medusa-fulfillment-zipnova.git"
+    "url": "git+https://github.com/IA-ERP/medusa-fulfillment-zipnova.git"
   },
-  "homepage": "https://github.com/KSS-Develop/medusa-fulfillment-zipnova#readme",
+  "homepage": "https://github.com/IA-ERP/medusa-fulfillment-zipnova#readme",
   "bugs": {
-    "url": "https://github.com/KSS-Develop/medusa-fulfillment-zipnova/issues"
+    "url": "https://github.com/IA-ERP/medusa-fulfillment-zipnova/issues"
   },
   "publishConfig": {
     "access": "public",
