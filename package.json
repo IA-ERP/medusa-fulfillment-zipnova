@@ -1,6 +1,6 @@
 {
   "name": "@ia-erp/medusa-fulfillment-zipnova",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zipnova Envíos API v2 para Medusa v2: Argentina, Chile y México (cotización en vivo, creación de envíos, tracking, cancelación y flota propia). Hecho por IA ERP.",
   "author": "IA ERP <support@ia-erp.cl>",
   "license": "MIT",
