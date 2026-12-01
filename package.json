@@ -1,0 +1,70 @@
+{
+  "name": "@ia-erp/medusa-fulfillment-zipnova",
+  "version": "0.1.0",
+  "description": "Zipnova Envíos API v2 para Medusa v2: Argentina, Chile y México (cotización en vivo, creación de envíos, tracking, cancelación y flota propia). Hecho por IA ERP.",
+  "author": "IA ERP <support@ia-erp.cl>",
+  "license": "MIT",
+  "keywords": [
+    "argentina",
+    "chile",
+    "ecommerce",
+    "fulfillment",
+    "latam",
+    "medusa",
+    "medusa-fulfillment",
+    "medusa-plugin",
+    "medusa-v2",
+    "mexico",
+    "shipping",
+    "zipnova"
+  ],
+  "files": [
+    ".medusa/server",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./.medusa/server/src/index.d.ts",
+      "default": "./.medusa/server/src/index.js"
+    },
+    "./package.json": "./package.json",
+    "./providers/*": "./.medusa/server/src/providers/*/index.js",
+    "./*": "./.medusa/server/src/*.js"
+  },
+  "scripts": {
+    "build": "medusa plugin:build",
+    "dev": "medusa plugin:develop",
+    "prepublishOnly": "medusa plugin:build",
+    "test": "node --experimental-strip-types --no-warnings --test test/*.test.ts",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "peerDependencies": {
+    "@medusajs/framework": ">=2.11.0",
+    "@medusajs/medusa": ">=2.11.0"
+  },
+  "devDependencies": {
+    "@medusajs/cli": "2.22.6",
+    "@medusajs/framework": "2.22.6",
+    "@medusajs/medusa": "2.22.6",
+    "@swc/core": "1.7.28",
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KSS-Develop/medusa-fulfillment-zipnova.git"
+  },
+  "homepage": "https://github.com/KSS-Develop/medusa-fulfillment-zipnova#readme",
+  "bugs": {
+    "url": "https://github.com/KSS-Develop/medusa-fulfillment-zipnova/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}
